@@ -4,4 +4,6 @@ Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Khôn
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Tìm case | Claude (Claude Code) gợi ý 3 case ngành y tế: Epic Sepsis Model, chatbot Tessa của NEDA, thuật toán Optum (Obermeyer 2019) | Chọn 2 case có nguồn gốc mở được | Optum: AI không mở được bài gốc trên Science hay PubMed (bị chặn hoặc đòi cookie), nên bỏ, không đưa vào bài |
+| Đọc nguồn, trích số liệu | Mở bài JAMA [case 1], CBS và NBC [case 2], trích nguyên văn các câu có con số | Tự mở lại 3 link JAMA, CBS, NBC để đối chiếu các con số ở mục 5 của case 1 và case 2 | Chỉ giữ số liệu AI trích được nguyên văn từ trang. Bỏ các số chỉ có trong tóm tắt tự sinh của công cụ (ví dụ "AUC 0,80"). Bỏ số "500–1.000 calo" vì CBS chỉ ghi "up to 1,000 calories" |
+| Soạn Snapshot, Brief Case, Harm Map | Viết bản nháp toàn bộ phần cá nhân theo template và RUBRIC | Chọn ngành Y tế, cung cấp thông tin mục 1, yêu cầu soát lại; đọc lại phần Nhận định của tôi ở mục 7 và Snapshot, đồng ý giữ nguyên | Soát lại: ngày gỡ Tessa (30/05/2023) chỉ là suy ra từ "Tuesday" trong NBC nên ghi rõ là suy luận; bỏ harm lens "Misinformation" ở case 1 vì nguồn không đủ căn cứ; Severity của cả 2 case để "Chưa đủ dữ liệu" vì nguồn không xác nhận tổn hại thực tế |

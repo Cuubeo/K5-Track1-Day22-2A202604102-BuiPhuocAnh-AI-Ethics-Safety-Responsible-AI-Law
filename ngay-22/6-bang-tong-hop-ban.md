@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| Y tế / symptom checker / health assistant (Bùi Phước Anh) | Cao: AI gợi ý nhưng gợi ý đó quyết định có phát hiện bệnh kịp thời hay không; ảnh hưởng tới sức khỏe, tính mạng; bệnh nhân không biết để phản đối | Injury, Misinformation (Epic Sepsis Model; chatbot Tessa) | Epic: Model, có căn cứ (AUC 0,63, bỏ sót 67%); UX/ngưỡng cảnh báo là giả thuyết. Tessa: System message và grounding, giả thuyết | Bác sĩ xác nhận cảnh báo trước khi ra y lệnh; bệnh viện kiểm định mô hình trên dữ liệu của mình trước khi triển khai; chatbot phải chuyển ngay sang chuyên viên khi có chủ đề nguy hiểm |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 

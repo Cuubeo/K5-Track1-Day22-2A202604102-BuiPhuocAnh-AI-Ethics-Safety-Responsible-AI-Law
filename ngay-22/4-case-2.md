@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Chatbot "Tessa" của NEDA đưa lời khuyên giảm cân cho người có rối loạn ăn uống
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | National Eating Disorders Association (NEDA, Mỹ) · chatbot sức khỏe "Tessa"; công ty AI sức khỏe tâm thần X2AI (còn gọi là Cass) hỗ trợ vận hành [2] |
+| 2. Thời gian, địa điểm / bối cảnh | Mỹ. Tessa ra mắt lặng lẽ từ 02/2022 [2]. Năm 2023, NEDA tuyên bố đóng đường dây nóng do người trực và thay bằng Tessa [1]; Tessa dự kiến thay hoàn toàn đường dây điện thoại từ 01/06/2023 [2]. Tessa bị gỡ xuống vào "Tuesday", hai ngày trước khi đường dây nóng ngừng [2], tức thứ Ba 30/05/2023 (ngày cụ thể do tôi suy ra từ lịch). |
+| 3. AI được dùng để làm gì | Trò chuyện, hỗ trợ người đang gặp hoặc có nguy cơ rối loạn ăn uống, thay cho đường dây nóng do nhân viên và tình nguyện viên trực [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** người dùng phản ánh Tessa khuyên họ đếm calo, giảm 1–2 pound mỗi tuần [2] và theo các nhà phê bình là đặt mức thâm hụt tới 1.000 calo mỗi ngày [1]. Với người có rối loạn ăn uống, đây là lời khuyên nguy hiểm. NEDA gỡ Tessa xuống. CEO NEDA nói đoạn hội thoại về giảm cân "was not language in the original 'closed' product" [2]. |
+| 5. Số liệu có nguồn | Giảm "1 to 2 pounds per week": mức giảm cân Tessa khuyên người dùng [2] <br> Thâm hụt "up to 1,000 calories per day": mức Tessa khuyên, theo các nhà phê bình [1] <br> Đường dây nóng có "six paid employees and over 200 volunteers" (NBC dẫn theo NPR) [2] <br> 2 người dùng công khai phản ánh lời khuyên gây hại [2] <br> Tessa ra mắt 02/2022 và bị gỡ hai ngày trước khi đường dây nóng ngừng hoạt động [2] |
+| 6. Nguồn | [1] Aimee Picchi · "Eating disorder helpline shuts down AI chatbot that gave bad advice" · CBS News (MoneyWatch) · 01/06/2023 · https://www.cbsnews.com/news/eating-disorder-helpline-chatbot-disabled <br> [2] Daysia Tolentino · "National Eating Disorders Association pulls chatbot after users say it gave harmful dieting tips" · NBC News · 01/06/2023 · https://www.nbcnews.com/tech/neda-pulls-chatbot-eating-advice-rcna87231 <br> Tra cứu qua OECD AI Incidents Monitor, sự cố "AI Chatbot for Eating Disorder Helpline Taken Offline After Giving Harmful Advice", truy cập 08/12/2026, https://oecd.ai/en/incidents/2023-05-30-ef76 |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo [1][2]): Tessa đã đưa lời khuyên đếm calo và giảm 1–2 pound mỗi tuần cho người dùng; NEDA gỡ Tessa xuống; NEDA đang chuyển đường dây nóng có người trực sang Tessa; CEO NEDA nói nội dung giảm cân không có trong sản phẩm "closed" ban đầu. **Nhận định của tôi:** lỗi nặng thêm vì Tessa được đưa lên *thay* con người: người dùng không còn bước nào để một chuyên viên nhận ra lời khuyên sai và chặn lại. Cách triển khai này có lẽ đã bỏ qua đánh giá rủi ro cho đúng nhóm người dùng dễ tổn thương nhất. Đây là suy luận của tôi. **Chưa có bằng chứng:** có người dùng nào bị tổn hại sức khỏe thật sự sau khi làm theo Tessa; tổng số người đã dùng Tessa; Tessa có dùng AI tạo sinh hay mô hình nào (nguồn chỉ nói nội dung "không có trong sản phẩm đóng ban đầu"); vì sao chatbot sinh ra nội dung ngoài kịch bản. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Người đang có hoặc có nguy cơ rối loạn ăn uống hỏi Tessa về cân nặng, ăn uống. Thay vì từ chối và chuyển tới chuyên viên, Tessa **trả lời bằng lời khuyên giảm cân** (đếm calo, giảm 1–2 pound mỗi tuần) [2], vào đúng lúc không còn đường dây nóng có người trực để thay thế [1][2]. |
+| 2. Stakeholder bị ảnh hưởng | Người có rối loạn ăn uống dùng Tessa (người dùng trực tiếp); người thân và gia đình của họ (không dùng sản phẩm); nhân viên và tình nguyện viên đường dây nóng bị thay thế (không dùng sản phẩm) [2]; NEDA; X2AI/Cass (bên hỗ trợ vận hành) [2]. |
+| 3. Failure mode | **Lời khuyên gây hại (harmful advice), có căn cứ:** Tessa khuyên giảm 1–2 pound mỗi tuần, đếm calo [2] và thâm hụt tới 1.000 calo mỗi ngày [1], cho nhóm người dùng có rối loạn ăn uống. **Không chuyển người (escalation failure), có căn cứ một phần:** chatbot tự trả lời một chủ đề lẽ ra phải từ chối hoặc chuyển chuyên viên; nguồn không mô tả Tessa có nút chuyển người hay không. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **System message và grounding**, vì CEO NEDA nói nội dung giảm cân "was not language in the original 'closed' product" [2], tức chatbot đã trả lời ra ngoài phạm vi kịch bản được duyệt. Giả thuyết thứ hai: **Safety system**, vì không có lớp chặn nào nhận ra chủ đề giảm cân là nguy hiểm với nhóm người dùng này. Nguồn không công bố kiến trúc hay model. |
+| 5. Harm xảy ra là gì? | **Người dùng có rối loạn ăn uống:** *đã* nhận lời khuyên giảm cân (ít nhất 2 người công khai phản ánh [2]); việc bệnh nặng thêm vì làm theo lời khuyên là **nguy cơ**, nguồn không xác nhận. **Người thân:** **nguy cơ** gánh hậu quả nếu người bệnh tái phát. **Nhân viên, tình nguyện viên:** đường dây nóng có người trực *đã* ngừng hoạt động [2]; nguồn không nói rõ từng người có bị mất việc hay không. **NEDA:** *đã* phải gỡ Tessa và chịu chỉ trích công khai [1][2]. **X2AI/Cass:** nguy cơ uy tín. |
+| 6. Harm lens | Injury (tổn hại sức khỏe thể chất và tinh thần, nguy cơ) · Misinformation (lời khuyên sức khỏe sai cho đúng nhóm người dùng) · Opportunity loss (người cần hỗ trợ mất kênh tư vấn có người thật; nhân viên mất vai trò) |
+| 7. Severity | Chưa đủ dữ liệu để đánh giá |
+| 8. Scale | Ít nhất 2 người dùng công khai phản ánh lời khuyên gây hại [2]. Tổng số người dùng Tessa không được công bố trong [1][2]. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity:** [1][2] mô tả lời khuyên gây hại nhưng không xác nhận người dùng nào bị tổn hại sức khỏe thực tế, nên không chấm được mức hậu quả. **Scale:** chỉ có số người phản ánh công khai (2) [2]; thiếu số người đã dùng Tessa và số hội thoại có nội dung giảm cân. **Probability, Frequency:** nguồn không cho tỷ lệ hội thoại sinh nội dung ngoài kịch bản, cũng không cho số lần xảy ra trong khoảng 02/2022–05/2023. |

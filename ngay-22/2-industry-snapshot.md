@@ -2,9 +2,11 @@
 
 > Điền theo [Bước 1–2](../docs/03-industry-snapshot.md). Ngành ghi ở mục 1 của [README](../README.md). Mỗi dòng có **đánh giá** và **lý do**.
 
+Ngành: **Y tế / symptom checker / health assistant**
+
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | **Bệnh nhân nằm viện** (không trực tiếp dùng công cụ): bị bỏ sót hoặc phát hiện muộn bệnh nặng khi mô hình cảnh báo lâm sàng dự đoán sai, dẫn tới tổn hại thể chất (injury). **Người dùng chatbot sức khỏe**, đặc biệt là người đang có bệnh tâm thần hoặc rối loạn ăn uống: nhận lời khuyên gây hại, làm bệnh nặng thêm. **Bác sĩ, điều dưỡng**: quá tải vì cảnh báo sai, dần bỏ qua cảnh báo (alert fatigue), hoặc tin AI quá mức. **Nhân viên, tình nguyện viên hỗ trợ**: mất vai trò khi tổ chức thay người bằng chatbot. **Người thân bệnh nhân**: chịu hậu quả tinh thần và tài chính khi bệnh nhân bị hại. **Bệnh viện, nhà phát triển**: thiệt hại tài chính, pháp lý, uy tín. |
+| 2. Mức độ high stakes | **Cao.** (1) AI thường chỉ *gợi ý* (cảnh báo, lời khuyên), nhưng gợi ý đó quyết định bác sĩ có xem lại bệnh nhân kịp thời hay không, và với chatbot thì người dùng thường làm theo luôn, không qua ai kiểm. (2) Quyền lợi bị ảnh hưởng là sức khỏe và tính mạng, và sai sót thường không đảo ngược được. (3) Bệnh nhân hầu như không biết điểm rủi ro của mình do AI tính, nên không có cách phản đối. QĐ 33/2026 cũng xếp y tế vào 6 lĩnh vực có hệ thống AI rủi ro cao (slide trang 34). |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Hồ sơ bệnh án điện tử, chẩn đoán, tiền sử bệnh; dấu hiệu sinh tồn, kết quả xét nghiệm; đơn thuốc; thông tin sức khỏe tâm thần và rối loạn ăn uống (cân nặng, chế độ ăn); nội dung người dùng tự kể với chatbot; dữ liệu sinh trắc học (ảnh y khoa, giọng nói); vị trí; thông tin bảo hiểm và thanh toán viện phí. Sức khỏe, sinh trắc học và vị trí là dữ liệu nhạy cảm theo NĐ 356/2025, Đ.4 (slide trang 36). |
+| 4. Nhu cầu human review | **Cao, bắt buộc.** (a) Cảnh báo lâm sàng: bác sĩ hoặc điều dưỡng phụ trách **xác nhận trước khi** ra y lệnh hay bỏ qua cảnh báo, có quyền gạt và phải ghi lý do; nhóm chất lượng của bệnh viện **kiểm định lại mô hình trên dữ liệu của chính bệnh viện trước khi triển khai**, sau đó định kỳ theo dõi tỷ lệ bỏ sót và tỷ lệ báo động sai. (b) Chatbot sức khỏe: chuyên gia lâm sàng **duyệt kịch bản và mọi thay đổi trước khi phát hành**; khi người dùng nhắc tới tự hại, giảm cân, bỏ thuốc thì **chuyển ngay** sang người tư vấn có chuyên môn; nhân viên đọc mẫu hội thoại hằng tuần. Tỷ lệ gạt kết quả AI gần 0% là dấu hiệu duyệt cho có. |
